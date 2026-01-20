@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.parent{
+    height: 650px;
+    width: 100%;
+    background-color: #F2F2F2;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.left{
+    height: 400px;
+    width: 500px;
+    margin-top: 100PX;
+    
+}
+.left img{
+    width: 300px;
+    margin-left: -30px ;
+    
+}
+
+.left p{
+    font-size: 24px;
+}
+.right{
+    height: 400px;
+    width: 400px;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 1px 1px 10px 1px gray;
+    border-radius: 10px;
+   
+    
+}
+.email,.password{
+    margin:20px 20px;
+    
+    
+    
+    
+}
+.email input{
+    height: 50px;
+    width: 100%;
+    border-radius: 7px;
+    
+    
+}
+.password input{
+    height: 50px;
+    width: 100%;
+    border-radius: 7px;
+  
+}
+.btn,.btnnew{
+    margin:20px 20px;
+    display: flex;
+    justify-content: center;
+}
+.btn button{
+    height: 50px;
+    width: 100%;
+background-color: #0866ff;
+border: none;
+font-size: 20px;
+border-radius: 7px;
+font-family: Helvetica;
+font-weight: bold;
+color: #F2F2F2;
+cursor: pointer;
+}
+.hr a{
+  display: flex;
+  justify-content: center;
+  color: #0866ff;
+}
+.btnnew button{
+  height: 50px;
+    width: 50%;
+background-color: #4da421;
+border: none;
+font-size: 16px;
+border-radius: 7px;
+font-family: Helvetica;
+font-weight: bold;
+color: #F2F2F2;
+cursor: pointer;
+}
+.line{
+    height: 1px;
+    width: 80%;
+    background-color: gray;
+    display: flex;
+    margin: 7px 40px;
+    opacity: 0.5;
+    
+}
